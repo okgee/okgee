@@ -1,0 +1,25 @@
+# zhengshou (@okgee)
+
+独立开发者。做 Agent 工具链、数据工程、以及把设计判断写成代码的界面生成器。
+
+## 正在做的
+
+**Atelier — 作品美化 Agent**
+输入作品 JSON 设定 → 推导配色 / 字体 / 版式 / 状态栏 → 生成与题材匹配的交互游玩界面 → 对话式只改局部、可撤回 → 一键导出 SillyTavern 主题。
+10 种题材，8 种版式原型，390×844 手机端自适应。8 次局部修改每次只触碰 1 个 spec 路径（diff 可核）。
+→ [在线 Demo](https://okgee.github.io/atelier-beautifier/) ｜ [主题包 gallery](https://okgee.github.io/atelier-beautifier/themes.html) ｜ [源码](https://github.com/okgee/atelier-beautifier)
+
+**Harbor 任务 — Agent RL 环境**
+5 个原创 Harbor 格式任务（办公自动化 ×3 + 通用终端 ×2），取自跨境代购的真实业务流程。Docker 实测 Oracle=1.0 / NOP=0，支持部分分。
+→ [源码 + QC Rubric](https://github.com/okgee/atelier-beautifier/tree/main/harbor-tasks)
+
+**1688-link-parser**
+解析 1688 / 淘宝 / 天猫 / 京东 / 拼多多 / 闲鱼商品链接，输出规范化结果。
+→ [源码](https://github.com/okgee/1688-link-parser)
+
+## 爱发电
+主题包和后续作品会在爱发电发布：
+→ **https://afdian.com/a/zhengshou**（入驻认证中）
+
+## 联系
+843532172@qq.com
