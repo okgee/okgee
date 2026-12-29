@@ -2,6 +2,10 @@
 
 独立开发者。做 Agent 工具链、数据工程、以及把设计判断写成代码的界面生成器。
 
+**EastBridge Sourcing — 跨境代购平台**
+粘贴淘宝 / 1688 / JD 链接 → 即时美元报价（商品 + 国内运费 + 8% 服务费 + $2 处理费）→ PayPal 付款 → 订单跟踪。Node 零依赖 + SQLite，Docker 部署，22 个测试，内置违禁品筛查。
+→ [在线站点](https://www.aipayminder.com/eastbridge/) ｜ 报价引擎开源在 Atelier 仓库的 `harbor-tasks/`（取自同一套业务流程）
+
 ## 正在做的
 
 **Atelier — 作品美化 Agent**
