@@ -23,7 +23,7 @@
 
 ## 支持 / 定制
 主题包和后续作品会通过爱发电发布（入驻中）。在那之前：
-→ 支持作者：**https://paypal.me/843532172** ｜ 定制专属主题：**843532172@qq.com**
+→ 支持作者：**https://paypal.me/843532172** ｜ 定制专属主题：**admin@aipayminder.com**
 
 ## 联系
-843532172@qq.com
+admin@aipayminder.com
